@@ -5,7 +5,7 @@ import { Button } from '#/components/ui/button'
 // Same film as /about. The visited flag is written the moment the modal first
 // opens, so a refresh or a return visit never replays it.
 const VIDEO_URL =
-  'https://buzz.masky.ai/media/e635c682fced9856fb1a9d62fa9644bb643d238e17f41d9ac0bf2cd71b598a05.mp4'
+  'https://ik.imagekit.io/masky/hyperagent/hyperagent-explainer.mp4?tr=orig-true'
 const VISITED_KEY = 'hyperagent:visited'
 
 export function WelcomeDialog() {
