@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
 
 const VIDEO_URL =
-  'https://buzz.masky.ai/media/2bfd7282819e7b4178aa28851ebe219cccbd609d11ec9fc63bc617bbaa0223d0.mp4'
+  'https://ik.imagekit.io/masky/hyperagent/hyperagent-explainer.mp4?tr=orig-true'
 
 export const Route = createFileRoute('/about')({
   ssr: false,
